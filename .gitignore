@@ -1,0 +1,4 @@
+.env
+/note
+/frontend/node_modules
+CLAUDE.md

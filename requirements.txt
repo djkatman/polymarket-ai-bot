@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+pandas
+web3
+python-dotenv
+eth-account
+openai
+psycopg2-binary

@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+eth-account
+anthropic
+py-clob-client
+psycopg2-binary
