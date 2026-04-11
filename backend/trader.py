@@ -48,6 +48,7 @@ def place_order(
     market_prob: float = 0.0,
     ai_prob: float = 0.0,
     edge: float = 0.0,
+    condition_id: str = "",
 ) -> dict:
     """
     GTC 指値注文を送信する。DRY_RUN=True の場合は仮想記録のみ。
@@ -66,6 +67,7 @@ def place_order(
         return record_trade(
             question=question,
             token_id=token_id,
+            condition_id=condition_id,
             side=side,
             price=price,
             size=amount,

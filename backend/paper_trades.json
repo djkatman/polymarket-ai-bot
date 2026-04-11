@@ -10,8 +10,9 @@
     "market_prob": 0.4475,
     "ai_prob": 0.08,
     "edge": -0.3675,
-    "status": "open",
-    "pnl": null
+    "status": "won",
+    "pnl": 124.02,
+    "condition_id": "0xd9b8ba7d2280021f31fd1cd8c1f02e5dd288ec4dfde26bda12d0db7d1dcb4183"
   },
   {
     "id": 2,
@@ -38,8 +39,9 @@
     "market_prob": 0.16,
     "ai_prob": 0.5,
     "edge": 0.34,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -141.67,
+    "condition_id": "0xce46863c512c65047bc4fd211d5802b2bf320c434298bde51113182893d7b11f"
   },
   {
     "id": 4,
@@ -66,8 +68,9 @@
     "market_prob": 0.3975,
     "ai_prob": 0.15,
     "edge": -0.2475,
-    "status": "open",
-    "pnl": null
+    "status": "won",
+    "pnl": 68.04,
+    "condition_id": "0x1abbd6306fd2618bfa1b454c5334440819a5afd37a82d01feafddf4a5455672e"
   },
   {
     "id": 6,
@@ -108,8 +111,9 @@
     "market_prob": 0.63,
     "ai_prob": 0.08,
     "edge": -0.55,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -229.17,
+    "condition_id": "0x2779b793a8d3de20caf3cdab87533eb47076a4061b062eb7cbb2639a4e9bf0d5"
   },
   {
     "id": 9,
@@ -122,8 +126,9 @@
     "market_prob": 0.905,
     "ai_prob": 0.12,
     "edge": -0.785,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -327.08,
+    "condition_id": "0xfd7d945440a5cad32bb506f130dc64e04262cb222ff8472eb1aa9847df610910"
   },
   {
     "id": 10,
@@ -164,8 +169,9 @@
     "market_prob": 0.905,
     "ai_prob": 0.15,
     "edge": -0.755,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -314.58,
+    "condition_id": "0xfd7d945440a5cad32bb506f130dc64e04262cb222ff8472eb1aa9847df610910"
   },
   {
     "id": 13,
@@ -178,8 +184,9 @@
     "market_prob": 0.535,
     "ai_prob": 0.08,
     "edge": -0.455,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -189.58,
+    "condition_id": "0x2779b793a8d3de20caf3cdab87533eb47076a4061b062eb7cbb2639a4e9bf0d5"
   },
   {
     "id": 14,
@@ -206,8 +213,9 @@
     "market_prob": 0.0865,
     "ai_prob": 0.5,
     "edge": 0.4135,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -172.29,
+    "condition_id": "0xd9b8ba7d2280021f31fd1cd8c1f02e5dd288ec4dfde26bda12d0db7d1dcb4183"
   },
   {
     "id": 16,
@@ -234,8 +242,9 @@
     "market_prob": 0.56,
     "ai_prob": 0.08,
     "edge": -0.48,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -200.0,
+    "condition_id": "0x0b0b2f0603786ebda674a70c41ea54eddf4ab88610b2f523b511e8afe1f09263"
   },
   {
     "id": 18,
@@ -262,8 +271,9 @@
     "market_prob": 0.1265,
     "ai_prob": 0.92,
     "edge": 0.7935,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -330.63,
+    "condition_id": "0x605b1fd3bd76d0bf625fff70aab3673b34767f6dcb28153ccdcbc4e46247536d"
   },
   {
     "id": 20,
@@ -276,8 +286,9 @@
     "market_prob": 0.205,
     "ai_prob": 0.5,
     "edge": 0.295,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -122.92,
+    "condition_id": "0xe7cf9e580201ed67a865906b16701cee5fd943a3b994cf5985cb9ba97003ccad"
   },
   {
     "id": 21,
@@ -290,8 +301,9 @@
     "market_prob": 0.696,
     "ai_prob": 0.15,
     "edge": -0.546,
-    "status": "open",
-    "pnl": null
+    "status": "won",
+    "pnl": 520.86,
+    "condition_id": "0x1abbd6306fd2618bfa1b454c5334440819a5afd37a82d01feafddf4a5455672e"
   },
   {
     "id": 22,
@@ -333,7 +345,8 @@
     "ai_prob": 0.56,
     "edge": 0.355,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0xc8ee0b82f24f98b77437f907c8c18d323f75d3f20f9e4d1552202de91d9bf572"
   },
   {
     "id": 25,
@@ -346,8 +359,9 @@
     "market_prob": 0.26,
     "ai_prob": 0.08,
     "edge": -0.18,
-    "status": "open",
-    "pnl": null
+    "status": "won",
+    "pnl": 26.35,
+    "condition_id": "0x987d785bba513b70b53fc5559f59e33f3303df108bbcd55f319da9002687882d"
   },
   {
     "id": 26,
@@ -360,8 +374,9 @@
     "market_prob": 0.934,
     "ai_prob": 0.5,
     "edge": -0.434,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -180.83,
+    "condition_id": "0x417d06bc127f719cf07548aaad09819cec3d7bea16720d7c8d9685285ca8d041"
   },
   {
     "id": 27,
@@ -388,8 +403,9 @@
     "market_prob": 0.84,
     "ai_prob": 0.5,
     "edge": -0.34,
-    "status": "open",
-    "pnl": null
+    "status": "won",
+    "pnl": 743.77,
+    "condition_id": "0x3128abe7e583eb392cc96431e14bde1b48f9b796cf55cedd0ea9487cb39e9888"
   },
   {
     "id": 29,
@@ -417,7 +433,8 @@
     "ai_prob": 0.39,
     "edge": -0.33,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0xd3c0859cbeadc0696da69e882de3ee039b5559f9b4f0a61693f885f595548f17"
   },
   {
     "id": 31,
@@ -431,7 +448,8 @@
     "ai_prob": 0.48,
     "edge": 0.325,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x76491e9a766e094126fe7b5faa525842af6f7a8bc01832447cb59a543657230d"
   },
   {
     "id": 32,
@@ -445,7 +463,8 @@
     "ai_prob": 0.76,
     "edge": -0.155,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x18a1367d7336e1ecca29547e565163d5f044df655c354e175ac552e80dc657da"
   },
   {
     "id": 33,
@@ -459,7 +478,8 @@
     "ai_prob": 0.68,
     "edge": -0.155,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0xee8dabce975092de5084d38a49047d795f1b77bcccdfedd82ed7b85efa8f6b13"
   },
   {
     "id": 34,
@@ -501,7 +521,8 @@
     "ai_prob": 0.75,
     "edge": 0.66,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x6e2e5d86ef7d2315dc67bf0ba25daef8af325591e65ea765adbf9bd0f923a7d4"
   },
   {
     "id": 37,
@@ -514,8 +535,9 @@
     "market_prob": 0.907,
     "ai_prob": 0.15,
     "edge": -0.757,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -315.42,
+    "condition_id": "0x0b36d1867d8966e2abe6c80b33ed78c08808c1e5f0334f898674cd4eab3ffc10"
   },
   {
     "id": 38,
@@ -543,7 +565,8 @@
     "ai_prob": 0.5,
     "edge": -0.295,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x3d1972afad2fe06f6bf82798098f7b8c693b44d9801f0e0c27e9390bcf4416a1"
   },
   {
     "id": 40,
@@ -571,7 +594,8 @@
     "ai_prob": 0.75,
     "edge": -0.16,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x96d4e6f5e8c839534020125b600d617353e8b3a090838dd9a470993f5f767938"
   },
   {
     "id": 42,
@@ -585,7 +609,8 @@
     "ai_prob": 0.29,
     "edge": -0.235,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x42fdf66d080421453d5c8c3f6a2321028bed5a34c84e71d5efde9c495db99595"
   },
   {
     "id": 43,
@@ -599,7 +624,8 @@
     "ai_prob": 0.37,
     "edge": 0.23,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x4afd304502389fec745744eebbca54fe920e64af695d3cc0a1de681852fdabc7"
   },
   {
     "id": 44,
@@ -627,7 +653,8 @@
     "ai_prob": 0.5,
     "edge": -0.295,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x62f36e505066d08deafb8ec0b271e01bc96b89303803494f9a09d0b02fabe174"
   },
   {
     "id": 46,
@@ -641,7 +668,8 @@
     "ai_prob": 0.65,
     "edge": 0.245,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0xf7f5f2e8a180ace80934cf8918869d06f0796c4bbe3fab2c8ed35092b08e63d9"
   },
   {
     "id": 47,
@@ -655,7 +683,8 @@
     "ai_prob": 0.5,
     "edge": 0.15,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0xc09a18d4b2f6bf40672fb207d0f1330d57fd5e4c888d8764030c3e071b79daac"
   },
   {
     "id": 48,
@@ -668,8 +697,9 @@
     "market_prob": 0.085,
     "ai_prob": 0.5,
     "edge": 0.415,
-    "status": "open",
-    "pnl": null
+    "status": "won",
+    "pnl": 1861.43,
+    "condition_id": "0xd4224e0b052998bdd9110c70165bb389ea9ac846638a122c3d9c8b78d535019e"
   },
   {
     "id": 49,
@@ -697,7 +727,8 @@
     "ai_prob": 0.62,
     "edge": 0.23,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0xbffaf42cb86294ea1ba1e95c90ca992e1be36162981b416ce3713f0447c59906"
   },
   {
     "id": 51,
@@ -725,7 +756,8 @@
     "ai_prob": 0.41,
     "edge": 0.255,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0xa73e5addb01586a34c8a981fbd5694704fb8042b096b977422224c721ea690a5"
   },
   {
     "id": 53,
@@ -739,7 +771,8 @@
     "ai_prob": 0.42,
     "edge": 0.14,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0xd941b5b3d5a92d257c0d172363f68ca750f40fc8384325293675a675e8259cd5"
   },
   {
     "id": 54,
@@ -767,7 +800,8 @@
     "ai_prob": 0.26,
     "edge": -0.13,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x8aea8c837d6716deb62216bd94c8d064c1f441982d5d2acf07e3050db9c0a511"
   },
   {
     "id": 56,
@@ -781,7 +815,8 @@
     "ai_prob": 0.5,
     "edge": 0.19,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x0882f76e9ce0adf9fd09d13623b7e2dfc3fecae467296b4951c9f747b705389f"
   },
   {
     "id": 57,
@@ -794,8 +829,9 @@
     "market_prob": 0.057,
     "ai_prob": 0.5,
     "edge": 0.443,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -184.58,
+    "condition_id": "0xc1d81d5f2d7f426de2c9c3a1176d476f515accca6413795bc1f056383c30d16f"
   },
   {
     "id": 58,
@@ -879,7 +915,8 @@
     "ai_prob": 0.5,
     "edge": 0.4205,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0xfcfadfe5ce677172b89a0817d280db3fde2cf939174ff4ee4716ae2ffb737556"
   },
   {
     "id": 64,
@@ -893,7 +930,8 @@
     "ai_prob": 0.48,
     "edge": 0.215,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x32ab576bae6ea6f24586bc72fdc1d6221d766d7787e7d249cb47c7ec94ef4a88"
   },
   {
     "id": 65,
@@ -921,7 +959,8 @@
     "ai_prob": 0.68,
     "edge": -0.155,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x26d10affa9de9d058cdc04625fddcd97a404072a1d52d5e734642a0409ace71d"
   },
   {
     "id": 67,
@@ -948,8 +987,9 @@
     "market_prob": 0.435,
     "ai_prob": 0.08,
     "edge": -0.355,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -147.92,
+    "condition_id": "0x93478b9d8adb182c5627dff3e2c70291636d4a0fea72e8af575ff5232683dcb8"
   },
   {
     "id": 69,
@@ -976,8 +1016,9 @@
     "market_prob": 0.255,
     "ai_prob": 0.04,
     "edge": -0.215,
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -89.58,
+    "condition_id": "0x2b0e92596d0673e00ea21838e8505192cbe42724a64e475cd63444b188b02301"
   },
   {
     "id": 71,
@@ -991,7 +1032,8 @@
     "ai_prob": 0.5,
     "edge": 0.42,
     "status": "open",
-    "pnl": null
+    "pnl": null,
+    "condition_id": "0x756657d9a78019bcacfa9729d1ea68226ae3417cc3297914027c1999bd14d7ea"
   },
   {
     "id": 72,
@@ -1004,6 +1046,223 @@
     "market_prob": 0.6025,
     "ai_prob": 0.42,
     "edge": -0.1825,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 73,
+    "timestamp": "2026-04-11T06:50:06.758141+00:00",
+    "question": "Will the highest temperature in Hong Kong be 27°C on April 11?",
+    "token_id": "7184669786421161683317614857303622294357703871585958229858493257668506022719",
+    "side": "NO",
+    "price": 0.0745,
+    "size": 364.79,
+    "market_prob": 0.9255,
+    "ai_prob": 0.05,
+    "edge": -0.8755,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 74,
+    "timestamp": "2026-04-11T06:50:07.374057+00:00",
+    "question": "Will Bitcoin reach $73,000 on April 11?",
+    "token_id": "28192779807675093001862064494685653704406126880456188427738802876044160654327",
+    "side": "NO",
+    "price": 0.2435,
+    "size": 294.37,
+    "market_prob": 0.7565,
+    "ai_prob": 0.05,
+    "edge": -0.7065,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 75,
+    "timestamp": "2026-04-11T06:50:10.725935+00:00",
+    "question": "Will \"You, Me & Tuscany\" Opening Weekend Box Office be less than 8m?",
+    "token_id": "10620055781783928013044680924138516189719834672554799579898672942979390116510",
+    "side": "YES",
+    "price": 0.1615,
+    "size": 232.71,
+    "market_prob": 0.1615,
+    "ai_prob": 0.72,
+    "edge": 0.5585,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 76,
+    "timestamp": "2026-04-11T06:50:12.125423+00:00",
+    "question": "Will 5-6 SpaceX Starship launches successfully reach Space in 2026?",
+    "token_id": "20798336680914357427325280321488804035719515174673839031828260459847558923163",
+    "side": "YES",
+    "price": 0.14,
+    "size": 225.0,
+    "market_prob": 0.14,
+    "ai_prob": 0.68,
+    "edge": 0.54,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 77,
+    "timestamp": "2026-04-11T06:50:13.571603+00:00",
+    "question": "Will Tom Steyer win the California Governor Election in 2026?",
+    "token_id": "36038186568927998467509291483985866554521847803798174147820946484272760262519",
+    "side": "NO",
+    "price": 0.4985,
+    "size": 146.46,
+    "market_prob": 0.5015,
+    "ai_prob": 0.15,
+    "edge": -0.3515,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 78,
+    "timestamp": "2026-04-11T06:53:31.118140+00:00",
+    "question": "Will Bitcoin reach $74,000 April 6-12?",
+    "token_id": "68051312760799389774137409212350722801287274362468858800746500465119253858682",
+    "side": "NO",
+    "price": 0.565,
+    "size": 118.75,
+    "market_prob": 0.435,
+    "ai_prob": 0.15,
+    "edge": -0.285,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 79,
+    "timestamp": "2026-04-11T06:57:03.468339+00:00",
+    "question": "Will the highest temperature in Shenzhen be 27°C on April 11?",
+    "token_id": "64245867255910728715922182947459491252072883532435143418206769146443622694125",
+    "side": "NO",
+    "price": 0.108,
+    "size": 309.17,
+    "market_prob": 0.892,
+    "ai_prob": 0.15,
+    "edge": -0.742,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 80,
+    "timestamp": "2026-04-11T07:00:16.309563+00:00",
+    "question": "Will the highest temperature in Shenzhen be 28°C on April 11?",
+    "token_id": "68406907501428296421922988791699135611781934297561210414880665331909364610742",
+    "side": "YES",
+    "price": 0.06,
+    "size": 183.33,
+    "market_prob": 0.06,
+    "ai_prob": 0.5,
+    "edge": 0.44,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 81,
+    "timestamp": "2026-04-11T07:12:29.176063+00:00",
+    "question": "Will Bitcoin reach $73,000 on April 11?",
+    "condition_id": "0x85b59c5bc4efe64f167b261ffec4019f9ccf5b360a057a1ec146f3744c319d56",
+    "token_id": "41637367912915216680928381150648145686210477695981447581024179278494349346530",
+    "side": "YES",
+    "price": 0.766,
+    "size": 64.17,
+    "market_prob": 0.766,
+    "ai_prob": 0.92,
+    "edge": 0.154,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 82,
+    "timestamp": "2026-04-11T07:12:29.981586+00:00",
+    "question": "Will the highest temperature in Shenzhen be 27°C on April 11?",
+    "condition_id": "0x4694567a7f9057811292cb581623019db4d75603d40326679593fbef27c68c6b",
+    "token_id": "64245867255910728715922182947459491252072883532435143418206769146443622694125",
+    "side": "NO",
+    "price": 0.363,
+    "size": 232.08,
+    "market_prob": 0.637,
+    "ai_prob": 0.08,
+    "edge": -0.557,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 83,
+    "timestamp": "2026-04-11T07:12:30.625522+00:00",
+    "question": "Will the highest temperature in Shenzhen be 28°C on April 11?",
+    "condition_id": "0x8e373a9a0b08946af14853264e33314e568c90f2ab60268715dfabcd80da6288",
+    "token_id": "68406907501428296421922988791699135611781934297561210414880665331909364610742",
+    "side": "YES",
+    "price": 0.3135,
+    "size": 77.71,
+    "market_prob": 0.3135,
+    "ai_prob": 0.5,
+    "edge": 0.1865,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 84,
+    "timestamp": "2026-04-11T07:12:34.710509+00:00",
+    "question": "Will 5-6 SpaceX Starship launches successfully reach Space in 2026?",
+    "condition_id": "0x1fc6ebc7c289f983c41bbbabcb8f89c40dd6e1775c3fef1d4db27345900918c2",
+    "token_id": "20798336680914357427325280321488804035719515174673839031828260459847558923163",
+    "side": "YES",
+    "price": 0.14,
+    "size": 225.0,
+    "market_prob": 0.14,
+    "ai_prob": 0.68,
+    "edge": 0.54,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 85,
+    "timestamp": "2026-04-11T07:12:36.607036+00:00",
+    "question": "Will Tom Steyer win the California Governor Election in 2026?",
+    "condition_id": "0x8d62f20324e9e7f1a3c663ab6aac9a2f6e7adb96c6a69ac2cea7e08a71a7f2ef",
+    "token_id": "36038186568927998467509291483985866554521847803798174147820946484272760262519",
+    "side": "NO",
+    "price": 0.5,
+    "size": 158.33,
+    "market_prob": 0.5,
+    "ai_prob": 0.12,
+    "edge": -0.38,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 86,
+    "timestamp": "2026-04-11T07:12:39.898533+00:00",
+    "question": "Will the next Prime Minister of Hungary be Péter Magyar?",
+    "condition_id": "0x1480b819d03d4b6388d70e848b0384adf38c38d955cb783cdbcf6d4a436dee14",
+    "token_id": "114802065330196313748583636362219556679241104184345158405411161275523811071216",
+    "side": "NO",
+    "price": 0.295,
+    "size": 118.75,
+    "market_prob": 0.705,
+    "ai_prob": 0.42,
+    "edge": -0.285,
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": 87,
+    "timestamp": "2026-04-11T07:16:29.555170+00:00",
+    "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
+    "condition_id": "0x25fb28382075f418a944a781a9f8840e2f541152eea0d9798d1cabfa1466adbb",
+    "token_id": "42006549920912635238720143234628794318400295281074422564226738635663399130499",
+    "side": "NO",
+    "price": 0.397,
+    "size": 147.08,
+    "market_prob": 0.603,
+    "ai_prob": 0.25,
+    "edge": -0.353,
     "status": "open",
     "pnl": null
   }

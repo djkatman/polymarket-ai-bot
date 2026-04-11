@@ -57,6 +57,7 @@ def record_trade(
     market_prob: float,
     ai_prob: float,
     edge: float,
+    condition_id: str = "",
 ) -> dict:
     """仮想トレードを記録して返す"""
     trades = _load()
@@ -66,6 +67,7 @@ def record_trade(
         "id": trade_id,
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "question": question,
+        "condition_id": condition_id,
         "token_id": token_id,
         "side": side,
         "price": round(price, 4),

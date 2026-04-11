@@ -129,6 +129,7 @@ def run():
                     token_id = yes_token["token_id"]
                     price = market_prob
 
+                condition_id = m.get("conditionId", "")
                 logger.info(f"  → {mode}TRADE: {side}  size={size:.1f} USDC  price={price:.2f}")
                 place_order(
                     token_id, side, size, price,
@@ -136,6 +137,7 @@ def run():
                     market_prob=market_prob,
                     ai_prob=ai_prob,
                     edge=edge,
+                    condition_id=condition_id,
                 )
 
                 traded_today.add(question)
